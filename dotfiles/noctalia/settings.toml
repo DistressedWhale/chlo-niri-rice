@@ -1,0 +1,78 @@
+config_version = 15
+
+[bar.default]
+center = [ "clock", "date" ]
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "battery",
+    "control-center",
+    "session"
+]
+start = [ "wallpaper", "workspaces", "bar", "launcher" ]
+
+[brightness]
+enable_ddcutil = true
+
+[calendar]
+
+[control_center.calendar]
+show_events_card = false
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "nightlight"
+
+[[control_center.shortcuts]]
+type = "dark_mode"
+
+[location]
+address = ""
+
+[plugins]
+enabled = []
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/official-plugins"
+    name = "official"
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/community-plugins"
+    name = "community"
+
+    [[plugins.source]]
+    kind = "path"
+    location = "__HOME__/.local/share/noctalia-plugins"
+    name = "local"
+
+[shell]
+corner_radius_scale = 1.2000000178813934
+lang = "en"
+polkit_agent = true
+screen_time_enabled = true
+
+[theme]
+builtin = "Catppuccin"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "builtin"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "niri" ]
+
+[wallpaper]
+directory = "__HOME__/Pictures/Wallpapers"
+
+    [wallpaper.automation]
+    enabled = true
+    interval_seconds = 14400

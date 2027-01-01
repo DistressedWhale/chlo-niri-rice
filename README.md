@@ -1,12 +1,14 @@
 # Fedora 44 + Niri + Noctalia + Nix Home Manager Starter
 
-A standalone starter setup for **Fedora 44 KDE** with:
+My personal setup for **Fedora 44 KDE** with:
 
-- **Niri** scrollable tiling Wayland compositor (from Fedora 44 repos)
+- **Niri** scrollable tiling Wayland compositor 
 - **Noctalia** bar, launcher, notifications, lockscreen, and Catppuccin theming (from Fedora 44 repos)
 - **Kitty** terminal with Catppuccin Macchiato theme, custom rounded Powerline tabs, and Inconsolata LGC Nerd Font
 - **Zsh** with Oh My Zsh, `fzf-tab`, autosuggestions, syntax highlighting, **Starship** prompt, and **Fastfetch**
-- **Nix + Home Manager** for CLI tools, shell setup, and live-symlinked dotfiles, with `dnf` always available as an easy fallback
+- **Nix + Home Manager** for CLI tools, shell setup, and live-symlinked dotfiles
+
+The intention is for this repo to be used on a fresh install of Fedora 44 KDE
 
 ## Quick start (on a fresh Fedora 44 KDE install)
 
@@ -21,11 +23,11 @@ A standalone starter setup for **Fedora 44 KDE** with:
    ./startup.sh
    ```
 
-   If you use Claude Code, you can also open Claude in this folder and ask it to walk you through the setup (`CLAUDE.md` has the full checklist).
+   `CLAUDE.md` also contains help for an agent to walk you through the setup, with the full checklist
 
 3. Log out of KDE Plasma, pick **Niri** in the session menu on the login screen, and sign in.
 
-## Handiest Niri shortcuts
+## Niri shortcuts
 
 | Shortcut | Action |
 |---|---|
@@ -35,6 +37,8 @@ A standalone starter setup for **Fedora 44 KDE** with:
 | `Mod+Q` | Close window |
 | `Print` or `Mod+Shift+S` | Take a screenshot |
 | `Mod+Shift+/` | Show full hotkey overlay |
+| `Ctrl+Shift+Mod+Left/Right` | Move window onto next/previous monitor
+| `Ctrl+Shift+Mod+Up/Down` | Move window onto next/previous workspace
 
 ## Making it yours
 
@@ -48,14 +52,14 @@ A standalone starter setup for **Fedora 44 KDE** with:
   hm-apply "Add ripgrep / tools"
   ```
 
-- **Your own Git remote:** `startup.sh` initializes a brand-new local Git repo in `~/nix-config`. Connect your own repo whenever you like:
+- **Git remote:** `startup.sh` initializes a brand-new local Git repo in `~/nix-config`. Connect your own repo whenever you like:
 
   ```sh
   git -C ~/nix-config remote add origin <your-repo-url>
   git -C ~/nix-config push -u origin main
   ```
 
-  Prefer a private repo. Your config contains your username and, if you set it, your weather location.
+  Prefer a private repo, your config will contain your username and weather location.
 
 ## Licence
 
